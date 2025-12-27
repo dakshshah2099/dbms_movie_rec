@@ -1,0 +1,7 @@
+mysql-connector-python
+flask
+flask_cors
+datetime
+gunicorn
+faker
+dotenv
